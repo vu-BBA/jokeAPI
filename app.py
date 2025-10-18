@@ -1,7 +1,6 @@
 from flask import Flask, jsonify
 from flask_cors import CORS      # To allow HTML/JS pages to call your API
 import random
-
 app = Flask(__name__)
 CORS(app)  # enable cross-origin requests
 
